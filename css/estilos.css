@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color:whitesmoke;
+    color: #f0f4f8;
+    line-height: 1.6;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 ,h2,h3{
+    text-align: center;
+    color: #1c1c1c;
+    margin-bottom: 10px;
+}
+
+header{
+  background-color: #0d6efd;
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  
+}
+
+header h1{
+  color: white;
+}
+
+header p{
+ font-family: Arial, sans-serif;
+ color: white;
+ font-size: 24px;
+ margin-bottom: 20px;
+ text-align: center;
+}
+
+.navbar {
+    background-color: #0d6efd;
+    border-radius: 20px;
+    padding: 15px 0;
+    text-align: center;
+    margin-bottom: 20px;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex ;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navbar li {
+    display: inline-block;
+   
+}
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    background-color: #0d6efd;  
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 20px;
+
+    padding: 10px 20px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    border: 2px solid #fff; 
+}
+
+.navbar a:hover {
+    background-color: #6610f2; 
+    border-color: #fff;         
+    color: #fff;
+    box-shadow: 0 0 10px rgba(102, 16, 242, 0.6); 
+    transform: scale(1.05);    
+}
+
+.navbar a::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    transition: width 0.3s;
+    margin: auto;
+}
+.navbar a:hover::after {
+    width: 65%;
+}
+
+
+#fondo-intro {background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/Introduccion.png");}
+#fondo-importancia { background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/importancia.jpg");}
+#fondo-funcion { background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/ComoFunciona.jpg");}
+#fondo-tipos { background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/tipos.jpg");}
+#fondo-practicas {background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/aplicaciones.jpg");}
+#fondo-clima{ background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/clima.png")}
+#fondo-spotify{ background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/spotify.png")}
+#fondo-googlemaps{ background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/googlemaps.jpeg")}
+#fondo-pokemon{ background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/pokemon.png")}
+#fondo-deepl{ background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/LibreTranslate.jpg")}
+#fondo-explicacion{ background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/QueEsUnaAPI.jpg")}
+#fondo-ejemplo{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/ejemplo.png")}
+#fondo-utilidad{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/paraquesirve.png")}
+#fondo-importanciaApi{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/importanciaAPIS.png")}
+#fondo-definicionTipos{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/tiposAPIS.png")}
+#fondo-abierta_publica{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/que-es-una-api-abierta.jpg")}
+#fondo-privada{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/bancoprivada.jpeg")}
+#fondo-partner{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/partner.webp")}
+#fondo-apiweb{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/apiweb.jpg")}
+#fondo-biblioteca{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/bibliotecaapi.webp")}
+#fondo-hardware{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/hardwareapi.webp")}
+#fondo-Video{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/pokemon.png")}
+#fondo-Video2{background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/DragonBallZ.jpg")}
+#fondo-author{background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url("../img/samuraiX.webp");}
+
+
+.fondo {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
+  padding: 150px 60px; 
+  border-radius: 15px;
+  margin: 40px auto;
+  max-width: 1000px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#fondo-Video{
+  text-align: center;
+}
+
+#Contenedor-Video iframe{
+  width: 560px;
+  height: 315px;
+  border-radius: 20px;
+  display: block;
+  margin: 20px auto;
+}
+#foto-perfil{
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 25px auto;
+  border: 4px solid #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+}
+
+
+
+.fondo h2 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+
+.fondo p, 
+.fondo ul {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+
+.fondo:hover {
+  transform: scale(1.050);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); 
+  transition: all 0.3s ease;
+}
+
+footer form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+footer {
+  background-color: #0d6efd;
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+footer h3 {
+  color: white;
+  padding: auto;
+  margin-bottom: 20px;
+}
+
+fieldset {
+  border: 2px solid ;
+  display: block;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+fieldset input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+fieldset input:hover {
+  border-color:#0d6efd;
+  box-shadow: 0 0 5px rgba(68, 22, 233, 0.5);
+  transform: scale(1.050);
+}
+
+fieldset label {
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    padding: 10px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navbar a {
+    font-size: 1rem;
+    padding: 10px 15px;
+    width: 90%;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .fondo {
+    padding: 70px 20px;   
+    max-width: 100%;
+  }
+
+  .fondo p,
+  .fondo ul {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  #foto-perfil{
+    width: 160px;
+    height: 160px;
+  }
+
+
+  #Contenedor-Video iframe{
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9; 
+  }
+
+  footer {
+    padding: 20px;
+  }
+}
