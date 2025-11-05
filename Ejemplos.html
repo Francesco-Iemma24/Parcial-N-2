@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejemplo de APIS</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+<body>
+    <header>
+        <h1>Ejemplo de APIS</h1>
+     <p>Aprende todo sobre las APIs de una manera clara y sencilla.</p>
+    </header>
+  <div class="navbar">
+
+   <ul>
+
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="QueEsUnaAPI.html">Que es una API</a></li>
+    <li><a href="TiposDeAPIS.html">Tipos de APIS</a></li>
+    <li><a href="Ejemplos.html">Ejemplos</a></li>
+    <li><a href="Videos.html">Videos</a></li>
+    <li><a href="Suscripción.html">Suscripción Gratis</a></li>
+    <li><a href="Author.html">Author</a></li>
+     
+
+   </ul>
+
+   </div>
+   <div class="fondo" id="fondo-clima">
+
+    <h2>Ejemplo 1: API del Clima (OpenWeather)</h2>
+  
+    <p>La API de OpenWeather
+ permite obtener información actualizada sobre el clima de cualquier ciudad del mundo.
+Con solo enviar una solicitud con el nombre de la ciudad, recibes datos como temperatura, humedad, velocidad del viento y estado del cielo.</p>
+     
+     <br>
+  
+    <p>fetch('https://api.openweathermap.org/data/2.5/weather?q=Panama&appid=TU_API_KEY&units=metric')
+    .then(response => response.json())
+    .then(data => {
+    console.log(`Temperatura en ${data.name}: ${data.main.temp}°C`);
+     });</p>
+
+     <br>
+     <h2>Resultado esperado</h2>
+     <p>Temperatura en Panama: 30°C</p>
+   
+    </div>
+
+   <div class="fondo" id="fondo-spotify">
+    <h2>Ejemplo 2: API de Spotify</h2>
+  
+    <p>La API de Spotify permite a los desarrolladores acceder a canciones, artistas, listas de reproducción y álbumes.
+     Puedes integrarla para mostrar música en tu página o buscar canciones.</p>
+     <br>
+     <h2>Ejemplo de uso</h2>
+     <p>Con una búsqueda del artista “Shakira”, la API devuelve información como su nombre, popularidad y enlaces a sus álbumes.</p>
+
+     <h2>Ejemplo de resultado</h2>
+     <p>{
+  "artist": "Shakira",
+  "popularity": 89,
+  "genres": ["latin pop", "dance pop"],
+  "url": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+}</p>
+
+   </div>
+
+
+    <div class="fondo"id="fondo-googlemaps">
+        <h2>Ejemplo 3: API de Google Maps</h2>
+       
+        <p>Permite mostrar mapas personalizados, rutas y ubicaciones en una web.
+         Es muy usada por empresas para mostrar direcciones o calcular rutas entre puntos</p>
+         <br>
+        <h2>Ejemplo de uso</h2>
+        <p>Al solicitar la ruta entre dos ubicaciones, la API devuelve un mapa interactivo con las indicaciones paso a paso.</p>
+    </div>
+
+     <div class="fondo" id="fondo-pokemon">
+
+    <h2>Ejemplo 4: PokeAPI (Pokémon)</h2>
+
+
+
+    <p>La PokeAPI
+ es una de las APIs más populares entre los fans de Pokémon.
+Permite obtener información sobre más de 1000 Pokémon: su tipo, habilidades, peso, ataques y más.</p>
+     
+    <br>
+
+    <h2>Ejemplo de Uso</h2>
+    
+    <p>fetch('https://pokeapi.co/api/v2/pokemon/charizard')
+  .then(res => res.json())
+  .then(pokemon => {
+    console.log(`Pokémon: ${pokemon.name}, Tipo: ${pokemon.types[0].type.name}`);
+  });</p>
+
+  <h2>Resultado</h2>
+<br>
+   <p>Pokémon: charizard, Tipo: fire</p>
+
+   </div>
+
+     <div class="fondo" id="fondo-deepl">
+        <h2>Ejemplo 5: API de Traducción (LibreTranslate o DeepL)</h2>
+
+        
+
+     <p>Estas APIs permiten traducir textos entre varios idiomas de manera automática.</p> 
+     <br>
+
+     <h2>Ejemplo de Uso</h2>
+     <p>fetch('https://libretranslate.de/translate', {
+        method: 'POST',
+        body: JSON.stringify({
+        q: 'Hola mundo',
+        source: 'es',
+        target: 'en'
+        }),
+        headers: { 'Content-Type': 'application/json' }
+        })
+        .then(res => res.json())
+        .then(data => console.log(data.translatedText));</p>
+        <br>
+
+       <h2>Resultado</h2> 
+       <p>Hello world</p>
+
+     </div>
+
+     <footer>
+      <p>&copy; 2025 El Mundo de las APIS. Todos los derechos reservados. Parcial N°2 Francesco Iemma</p>
+     </footer>
+
+      
+</body>
+</html>
